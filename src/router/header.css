@@ -1,0 +1,24 @@
+.header{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body{
+    margin:0;
+    padding: 0;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    width:300px;
+}
+.header .link h3{
+    margin: 0;
+}
+.college .link{
+     margin:10px;
+    justify-content: space-around;
+    width: 200px;
+}
